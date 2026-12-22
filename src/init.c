@@ -8,10 +8,9 @@
  */
 #include <stdlib.h> // for NULL
 #include <R_ext/Rdynload.h>
+#include "bibutils.h"
 
 /* .C calls */
-
-extern void bibl_freeparams( void * );
 
 extern void any2xml_main( int *argcin, char *argv[], char *outfile[], double *nref );
 extern void xml2any_main( int *argcin, char *argv[], char *outfile[], double *nref );
